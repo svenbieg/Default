@@ -25,8 +25,7 @@ using namespace Storage::Streams;
 // Namespace
 //===========
 
-namespace Storage {
-	namespace Xml {
+namespace Storage::Xml {
 
 
 //========
@@ -486,4 +485,4 @@ m_Value=value;
 return true;
 }
 
-}}
+}
